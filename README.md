@@ -1,7 +1,6 @@
-# AWS-VPC-Peering-Simulation
-Local AWS VPC Peering and Bastion Host Educational Simulator using Python Flask.
 
 # AWS VPC Peering Simulator
+Local AWS VPC Peering and Bastion Host Educational Simulator using Python Flask.
 
 ## Project Description
 This project is a local educational simulator for understanding AWS VPC Peering and cloud networking concepts.
